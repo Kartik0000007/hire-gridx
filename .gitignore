@@ -46,3 +46,28 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+# Database backups and dumps (contain real production data, never commit)
+backups/
+project_resources/
+*.dump
+*.dump.sql
+hiregrid_*.dump
+
+# Restore working files & local scripts
+docs/counts_*.txt
+docs/restore_decisions.md
+backend/docs/counts_*.txt
+backend/docs/restore_decisions.md
+backend/scripts/make_test_schema.sh
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies, build outputs & local logs
+node_modules/
+dist/
+build/
+.dart_tool/
+debug.log
