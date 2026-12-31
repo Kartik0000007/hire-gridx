@@ -1,0 +1,288 @@
+
+# 🚀 Hire_Grid
+
+Hire_Grid is a full-stack placement preparation platform designed to help students prepare for company recruitment processes. The platform provides company-specific aptitude questions, exam preparation, and role-based dashboards for administrators, content managers, and students.
+
+---
+
+## 📌 Features
+
+### 👨‍🎓 Student Dashboard
+- User Registration & Login
+- Secure Authentication
+- View Available Companies
+- Free & Premium Company Content
+- Purchase Premium Companies
+- Company-wise Practice Questions
+- Instant Answer Validation (Correct/Wrong)
+- Track Practice Progress
+- Responsive Dashboard
+
+---
+
+### 🛠️ Super Admin Dashboard
+- Manage Users
+- Manage Content Managers
+- Manage Companies
+- Manage Exams
+- Manage Questions
+- Manage Categories
+- View Analytics
+- Manage Premium Content
+- Full Platform Control
+
+---
+
+### ✍️ Content Manager Dashboard
+- Add Companies
+- Update Company Information
+- Create Exams
+- Add Questions
+- Edit Questions
+- Manage Study Content
+- Manage Practice Tests
+
+---
+
+## 🚀 Performance & Cold-Start Strategy
+
+HireGrid implements production-grade mitigations for Render and Neon free-tier cold starts:
+- **Lightweight `/health` and `/ping` endpoints**: Enables zero-SQL keep-alive pings to prevent Render instance sleep.
+- **Neon Connection Pooling & Exponential Retry Backoff**: Automatic fallback to pooled connection strings (`-pooler`) with 300ms/700ms/1500ms query retries on compute wake.
+- **In-Memory Cache & Server Timeout**: 18s request timeout guard and response caching on high-frequency read endpoints.
+- **Cold-Start Aware Frontend UX**: Skeleton screens on initial load and friendly notification toasts if server response exceeds 3 seconds.
+- **Scheduled Keep-Alive Workflow**: See [`KEEP_ALIVE.md`](KEEP_ALIVE.md) for GitHub Actions cron setup.
+
+---
+
+## 🏗️ Tech Stack
+
+### Frontend
+- React.js
+- React Router
+- Tailwind CSS
+- CSS
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- PostgreSQL (Neon Serverless)
+
+### Authentication
+- JWT Authentication
+- Password Hashing
+
+---
+
+## 📂 Project Structure
+
+```
+hire-gridx/
+│
+├── frontend/                  # React + Vite web application
+│   ├── src/
+│   ├── public/
+│   ├── vercel.json
+│   ├── vite.config.js
+│   └── package.json
+│
+├── backend/                   # Node.js + Express API server
+│   ├── src/
+│   ├── controllers/
+│   ├── routes/
+│   ├── middlewares/
+│   ├── services/
+│   ├── utils/
+│   ├── config/
+│   ├── scripts/
+│   ├── tests/
+│   ├── public/
+│   ├── package.json
+│   └── index.js
+│
+├── database/                  # PostgreSQL migrations, schemas, config & SQL scripts
+│   ├── migrations/
+│   ├── schemas/
+│   ├── config/
+│   ├── sql/
+│   └── scripts/
+│
+├── application/               # Flutter mobile application (HireGridX)
+│   ├── lib/
+│   ├── test/
+│   ├── assets/
+│   ├── android/
+│   ├── ios/
+│   └── pubspec.yaml
+│
+├── .github/                   # CI/CD & keep-alive workflows
+├── .agents/                   # Agent skills & tooling
+├── docs/                      # Project & audit documentation
+├── audit-report/              # Audit & remediation reports
+├── README.md
+└── .gitignore
+```
+
+---
+
+## 👥 User Roles
+
+### Super Admin
+- Full system access
+- Manage all users
+- Manage companies
+- Manage exams
+- Manage premium content
+- View reports and analytics
+
+### Content Manager
+- Add company details
+- Upload exam questions
+- Edit and update content
+- Manage practice material
+
+### Student
+- Register/Login
+- Browse companies
+- Solve company questions
+- Get instant correct/wrong feedback
+- Purchase premium company content
+- Practice anytime
+
+---
+
+## 💡 How It Works
+
+1. Student creates an account.
+2. Student logs in.
+3. Dashboard displays available companies.
+4. Companies are marked as:
+   - 🟢 Free
+   - 💎 Premium
+5. Clicking a company opens its practice questions.
+6. Student answers each question.
+7. The system instantly checks whether the answer is correct or incorrect.
+8. Premium companies require purchase before access.
+
+---
+
+## 🔐 Authentication
+
+- Secure Login
+- JWT Token Authentication
+- Protected Routes
+- Role-Based Access Control
+
+---
+
+## 📦 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/yourusername/Hire_Grid.git
+```
+
+---
+
+### Backend
+
+```bash
+cd backend
+
+npm install
+
+npm start
+```
+
+---
+
+### Frontend
+
+```bash
+cd frontend
+
+npm install
+
+npm run dev
+```
+
+---
+
+### Application (Flutter)
+
+```bash
+cd application
+
+flutter pub get
+
+flutter run
+```
+
+---
+
+### Database
+
+See [`database/README.md`](database/README.md) for migrations, schemas, pool config, and SQL verification scripts.
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file inside the backend folder.
+
+```env
+PORT=5000
+
+DATABASE_URL=your_database_connection_string
+
+JWT_SECRET=your_jwt_secret
+
+EMAIL_USER=your_email
+
+EMAIL_PASSWORD=your_email_password
+```
+
+---
+
+## 📈 Future Enhancements
+
+- Mock Interviews
+- Coding Assessments
+- Resume Builder
+- AI Career Guidance
+- Company Interview Experience Sharing
+- Student Performance Analytics
+- Leaderboard
+- Certificates
+- Email Notifications
+- Payment Gateway Integration
+
+---
+
+## 🎯 Project Goal
+
+Hire_Grid aims to bridge the gap between students and campus placements by providing company-specific preparation resources, practice exams, and premium learning content through a simple and scalable platform.
+
+---
+
+## 👨‍💻 Developed By
+
+**Jevin Parmar**
+
+MCA Student
+
+India
+
+---
+
+## 📜 License
+2026
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you found this project helpful, consider giving it a Star on GitHub!
