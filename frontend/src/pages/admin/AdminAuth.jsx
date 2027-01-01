@@ -63,7 +63,7 @@ export default function AdminAuth() {
           },
         });
       }
-    } catch {
+    } catch (err) {
       console.error(err);
       setError(err.message || "Access denied. Invalid credentials. Please try again.");
     } finally {

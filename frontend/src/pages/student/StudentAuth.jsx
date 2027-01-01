@@ -9,7 +9,7 @@ import {
   KeyRound,
 } from "lucide-react";
 import { api, getDeviceId, getDeviceName } from "../../lib/api";
-import { signupSchema } from "../../lib/schemas/auth";
+import { signupSchema, loginSchema } from "../../lib/schemas/auth";
 import AuthLayout from "../../components/auth/AuthLayout";
 import AuthCard from "../../components/auth/AuthCard";
 import AuthInput from "../../components/auth/AuthInput";
@@ -179,7 +179,7 @@ export default function StudentAuth() {
         localStorage.setItem("user", JSON.stringify(res.user));
         navigate("/student-dashboard", { state: { user: res.user } });
       }
-    } catch {
+    } catch (err) {
       setError(err.message || "Something went wrong. Please try again.");
     } finally {
       setLoading(false);
@@ -200,7 +200,7 @@ export default function StudentAuth() {
       const res = await api.post("/auth/forgot-password", { email: formData.email.trim() });
       setResetSent(true);
       setSuccessMessage(res.message || "Password reset code sent to your email.");
-    } catch {
+    } catch (err) {
       setError(err.message || "Failed to send reset code.");
     } finally {
       setLoading(false);
@@ -232,7 +232,7 @@ export default function StudentAuth() {
       });
       switchMode("login");
       setSuccessMessage("Password reset successfully. Please sign in with your new password.");
-    } catch {
+    } catch (err) {
       setError(err.message || "Failed to reset password.");
     } finally {
       setLoading(false);

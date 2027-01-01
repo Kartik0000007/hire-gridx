@@ -214,7 +214,7 @@ export default function StudentDashboard() {
           answers,
           violationCount: warningCount,
         });
-      } catch {
+      } catch (err) {
         console.error("Auto-sync heartbeat failed:", err);
       }
     }, 30000);
@@ -328,7 +328,7 @@ export default function StudentDashboard() {
         if (lbRes && lbRes.success) {
           setLeaderboard(lbRes.leaderboard || []);
         }
-      } catch {
+      } catch (e) {
         console.error("Dashboard metadata fetch error:", e);
       }
     };
@@ -366,7 +366,7 @@ export default function StudentDashboard() {
         setActiveModule(null);
         setActiveMasterModule(null);
       }
-    } catch {
+    } catch (err) {
       console.error(err);
       showToast("Failed to start assessment: " + err.message, "error");
     }
@@ -418,7 +418,7 @@ export default function StudentDashboard() {
       });
       setAccessRequestSent((prev) => ({ ...prev, [item.id]: true }));
       showToast("Access request submitted successfully.", "success");
-    } catch {
+    } catch (err) {
       console.error(err);
       showToast("Failed to submit request.", "error");
     }
@@ -646,7 +646,7 @@ export default function StudentDashboard() {
         cachedMasterDataTime = Date.now();
 
         setLoadingMetadata(false);
-      } catch {
+      } catch (err) {
         console.error("Error loading dashboard metadata:", err);
         setMetadataError(err.message || "Failed to load dashboard data. Please try again.");
         setLoadingMetadata(false);
@@ -776,7 +776,7 @@ export default function StudentDashboard() {
         setTimeLeft(res.timeLeft);
         setCurrentQuestionIndex(-1);
       }
-    } catch {
+    } catch (err) {
       showToast("Failed to initialize secure assessment: " + err.message, "error");
     } finally {
       setIsStartingModule(false);
@@ -930,7 +930,7 @@ export default function StudentDashboard() {
         setSubmitState(null);
         showToast("Error scoring test: " + (result.error || "Unknown error"), "error");
       }
-    } catch {
+    } catch (err) {
       releaseSubmissionLock();
       clearTimeout(preparingTimer);
       console.error("Score submission error:", err);
@@ -1053,7 +1053,7 @@ export default function StudentDashboard() {
         { merge: true },
       );
       setIsProfileOpen(false);
-    } catch {
+    } catch (err) {
       console.error(err);
       showToast("Failed to save profile", "error");
     }
@@ -1101,7 +1101,7 @@ export default function StudentDashboard() {
                     deviceName: navigator.userAgent.includes("Mobile") ? "Mobile Browser" : "Desktop Browser",
                   });
                   showToast("Permission request sent to Super Admin! The requested device will be listed as \"Requested Device.\"", "success");
-                } catch {
+                } catch (err) {
                   showToast("Request failed: " + (err.message || "Error submitting request."), "error");
                 }
               }}
@@ -1154,7 +1154,7 @@ export default function StudentDashboard() {
           branch_id: chosenBranch.id,
           branch: chosenBranch.name
         }));
-      } catch {
+      } catch (err) {
         showToast("Failed to set branch: " + err.message, "error");
       } finally {
         setSettingBranchId(null);
@@ -1437,7 +1437,7 @@ export default function StudentDashboard() {
                                   resetWarnings();
                                   setTimeLeft(res.timeLeft);
                                   setCurrentQuestionIndex(-1);
-                                } catch {
+                                } catch (err) {
                                   showToast(
                                     "Failed to initialize sub-test: " + err.message,
                                     "error"
@@ -2468,7 +2468,7 @@ export default function StudentDashboard() {
                       branchId: tempSelectedBranch.id
                     }));
                     window.location.reload();
-                  } catch {
+                  } catch (err) {
                     showToast("Failed to switch specialty: " + err.message, "error");
                   }
                 }}
