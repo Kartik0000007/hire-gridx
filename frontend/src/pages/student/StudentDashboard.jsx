@@ -1,13 +1,9 @@
 
-const isWebAllowedItem = (item) => {
-  if (!item) return false;
-  const p = (item.platform || "both").toString().trim().toLowerCase();
-  return p === "web" || p === "both";
-};
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { useLocation, Navigate, useNavigate } from "react-router-dom";
 import { attemptSubmitSchema } from "../../lib/schemas/exam";
-import { SvgDiagram } from "../../components/common/SvgDiagram";
+
+import {
   BookOpen,
   ChevronRight,
   ChevronLeft,
@@ -25,6 +21,7 @@ import { SvgDiagram } from "../../components/common/SvgDiagram";
   ListFilter,
   Loader2,
 } from "lucide-react";
+
 import { useTheme } from "../../ThemeContext";
 import { SvgDiagram } from "../../components/common/SvgDiagram";
 import { StudentHierarchyView } from "../../components/student/StudentHierarchyView";
@@ -42,17 +39,16 @@ import { StudentPlansView } from "../../components/student/StudentPlansView";
 import { StudentFeedbackView } from "../../components/student/StudentFeedbackView";
 import { StudentCompaniesView } from "../../components/student/StudentCompaniesView";
 import { api } from "../../lib/api";
-import { OperationType, auth, collection, db, doc, getDocs, handleFirestoreError, logOut, onSnapshot, orderBy, query, setDoc } from "../../firebase";
+import {
+  OperationType, auth, collection, db, doc, getDocs,
+  handleFirestoreError, logOut, onSnapshot, orderBy, query, setDoc
+} from "../../firebase";
 
 import { MathText } from "../../components/common/MathText";
 import { showToast } from "../../components/common/Toast";
 import { useExamAntiCheat } from "../../hooks/useExamAntiCheat";
 import { useWatermark } from "../../hooks/useWatermark";
 import { validateProfile } from "../../utils/validators";
-// Memory cache for Firestore master collections
-let cachedMasterData = null;
-let cachedMasterDataTime = 0;
-const FIRESTORE_CACHE_TTL = 30000; // 30 seconds TTL
 
 import {
   DashboardSkeleton,
@@ -61,6 +57,18 @@ import {
   ProfileSkeleton
 } from "../../components/loading/Skeletons";
 import { ProgressCircuitLoader } from "../../components/loading/ProgressCircuitLoader";
+
+// Memory cache for Firestore master collections
+let cachedMasterData = null;
+let cachedMasterDataTime = 0;
+const FIRESTORE_CACHE_TTL = 30000; // 30 seconds TTL
+
+// Platform visibility helper
+const isWebAllowedItem = (item) => {
+  if (!item) return false;
+  const p = (item.platform || "both").toString().trim().toLowerCase();
+  return p === "web" || p === "both";
+};
 
 export default function StudentDashboard() {
   const { syncUserTheme } = useTheme();

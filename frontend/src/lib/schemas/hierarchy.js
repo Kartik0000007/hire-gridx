@@ -9,5 +9,3 @@ export const hierarchyNodeSchema = z.object({
   sellType: z.enum(["pack", "subscription", "one_time"]).optional(),
   accessType: z.enum(["free", "premium_only"]).optional(),
 });
-
-export type HierarchyNodeInput = z.infer<typeof hierarchyNodeSchema>;
