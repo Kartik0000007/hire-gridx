@@ -1,0 +1,25 @@
+name: Keep Alive
+
+on:
+  schedule:
+    - cron: '*/5 * * * *' # Every 5 minutes
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    name: Backend Health Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Health check
+        env:
+          BACKEND_URL: https://hiregrid-webversion.onrender.com
+        run: |
+          echo "Checking backend health at $BACKEND_URL"
+          STATUS_CODE=$(curl -s -o /dev/null -w "%{http_code}" "$BACKEND_URL")
+          echo "Status code: $STATUS_CODE"
+          if [ "$STATUS_CODE" != "200" ]; then
+            echo "::error ::Backend health check failed with status $STATUS_CODE"
+            exit 1
+          else
+            echo "Backend health check passed"
+          fi

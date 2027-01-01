@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e5c72c13-b346-4a24-a483-cf3d8df19cee" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/lib/core/theme/app_colors.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/core/theme/app_colors.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/mock/mock_repositories.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/mock/mock_repositories.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/network/http_repositories.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/network/http_repositories.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/repositories/app_repositories.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/repositories/app_repositories.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/features/auth/forgot_password_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/features/auth/forgot_password_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/features/auth/signup_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/features/auth/signup_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/features/exam/exam_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/features/exam/exam_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/features/onboarding/branch_selection_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/features/onboarding/branch_selection_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/features/plans/payment_method_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/features/plans/payment_method_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/features/profile/subscriptions_history_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/features/profile/subscriptions_history_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/providers/app_providers.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/providers/app_providers.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminAccessRequestsTab.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminAccessRequestsTab.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminMaintenanceTab.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminMaintenanceTab.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminOverviewTab.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminOverviewTab.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminPaymentRequestsTab.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminPaymentRequestsTab.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminSystemHealthTab.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/admin/AdminSystemHealthTab.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/student/PlacementMissionView.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/student/PlacementMissionView.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/student/PremiumPurchaseView.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/student/PremiumPurchaseView.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/student/StudentCompaniesView.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/student/StudentCompaniesView.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/student/StudentDashboardView.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/student/StudentDashboardView.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/components/student/StudentSidebar.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/components/student/StudentSidebar.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/firebase.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/firebase.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/hooks/useApiData.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/hooks/useApiData.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/hooks/useDataFetch.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/hooks/useDataFetch.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/hooks/useExamAntiCheat.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/hooks/useExamAntiCheat.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/hooks/useWatermark.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/hooks/useWatermark.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/lib/accessControl.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/lib/accessControl.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/lib/api.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/lib/api.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/lib/authGuard.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/lib/authGuard.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/lib/realtime.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/lib/realtime.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/pages/admin/AdminAuth.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/pages/admin/AdminAuth.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/pages/admin/AdminDashboard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/pages/admin/AdminDashboard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/pages/admin/ContentManagerDashboard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/pages/admin/ContentManagerDashboard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/pages/student/StudentAuth.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/pages/student/StudentAuth.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid/src/pages/student/StudentDashboard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid/src/pages/student/StudentDashboard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/.env.example" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/routes/storageRoutes.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/routes/storageRoutes.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/config/cors.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/config/cors.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/config/database.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/config/database.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/config/env.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/config/env.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/config/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/config/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/config/security.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/config/security.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/database/init.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/database/init.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/middlewares/auth.middleware.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/middlewares/auth.middleware.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/middlewares/platform.middleware.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/middlewares/platform.middleware.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/admin-users/admin-users.repository.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/admin-users/admin-users.repository.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.repository.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.repository.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.routes.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.routes.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/auth/auth.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/exam-attempts/exam-attempts.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/exam-attempts/exam-attempts.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/misc/misc.controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/misc/misc.controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/misc/misc.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/misc/misc.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/modules/modules.repository.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/modules/modules.repository.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/modules/modules.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/modules/modules.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/placement-missions/placement-mission.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/placement-missions/placement-mission.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/plans/plans.controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/plans/plans.controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/plans/plans.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/plans/plans.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/revision/revision.controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/revision/revision.controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/users/users.controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/users/users.controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/users/users.repository.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/users/users.repository.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/modules/users/users.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/modules/users/users.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/routes/api.routes.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/routes/api.routes.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/services/accessChecker.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/services/accessChecker.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/services/email.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/services/email.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/services/otp.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/services/otp.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/services/realtime.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/services/realtime.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/services/scheduler.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/services/scheduler.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/services/storage.service.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/services/storage.service.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hire_grid_backend/src/utils/queryBuilder.js" beforeDir="false" afterPath="$PROJECT_DIR$/../hire_grid_backend/src/utils/queryBuilder.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3O6tPsdRw87gFSxL12A1H4kQFF1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/d drivee data/vibe coding/hiregridx/HireGrid_WebVersion/HireGridX"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e5c72c13-b346-4a24-a483-cf3d8df19cee" name="Changes" comment="" />
+      <created>1798475824837</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798475824837</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TrajectoryHostState">
+    <option name="hosts">
+      <list>
+        <HostState>
+          <option name="agentId" value="android-studio-agent-v2" />
+          <option name="conversationId" value="8eb314d0-7120-41d9-8825-a16b750aa7fe" />
+          <option name="hostId" value="TOOL_WINDOW" />
+          <option name="wasEmpty" value="true" />
+        </HostState>
+      </list>
+    </option>
+  </component>
+</project>
