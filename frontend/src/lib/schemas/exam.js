@@ -9,5 +9,3 @@ export const attemptSubmitSchema = z.object({
   ),
   bypassConfirm: z.boolean().optional(),
 });
-
-export type AttemptSubmitInput = z.infer<typeof attemptSubmitSchema>;
